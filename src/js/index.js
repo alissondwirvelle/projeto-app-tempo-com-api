@@ -1,5 +1,5 @@
 // coloque aqui a sua chave de api
-const chaveDaApi = "7045426fe3a3472abd8151624242711";
+const chaveDaApi = "912716ac5d0346cc88c141001252008";
 
 const botaoDeBusca = document.querySelector(".btn-busca");
 
